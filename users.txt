@@ -1,0 +1,4 @@
+Jk,vip,false,false
+ben,member,true,false
+enzu,member,false,false
+felix,nonMember,false,false
